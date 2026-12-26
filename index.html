@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VARNIKA — Luxury Kanchipuram Silk Saree Atelier</title>
+  <meta name="description" content="VARNIKA is a modern Indian luxury silk saree boutique celebrating handwoven Kanchipuram mulberry silk, antique gold zari, and timeless heritage drapes." />
+
+  <!-- Google Fonts: Editorial Serif + Minimal Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Velvet Curtain Grand Reveal (Brief entrance matching reference) -->
+  <div id="curtainIntro" class="curtain-intro" aria-hidden="true">
+    <div class="curtain-panel curtain-left"></div>
+    <div class="curtain-panel curtain-right"></div>
+    <div class="curtain-crest">
+      <div class="crest-emblem crest-emblem-lg">
+        <svg viewBox="0 0 80 80" class="crest-svg" aria-hidden="true">
+          <circle cx="40" cy="40" r="34" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3" />
+          <circle cx="40" cy="40" r="28" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M40 4 L43 10 L40 14 L37 10 Z M40 76 L43 70 L40 66 L37 70 Z M4 40 L10 43 L14 40 L10 37 Z M76 40 L70 43 L66 40 L70 37 Z" fill="currentColor" />
+        </svg>
+        <span class="crest-letter">V</span>
+      </div>
+      <div class="curtain-brand">VARNIKA</div>
+      <div class="curtain-sub">KANCHIPURAM SILK ATELIER</div>
+    </div>
+  </div>
+
+  <!-- Slim Editorial Navigation Bar -->
+  <header id="mainHeader" class="site-header fixed-top">
+    <nav class="navbar navbar-expand-lg varnika-navbar" aria-label="Primary Navigation">
+      <div class="container-fluid px-3 px-lg-5">
+
+        <!-- Mobile Left: Hamburger Toggle -->
+        <button class="navbar-toggler border-0 p-1 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNavDrawer" aria-controls="mobileNavDrawer" aria-label="Open navigation menu">
+          <i class="bi bi-list fs-3 text-ivory"></i>
+        </button>
+
+        <!-- Desktop Left Links -->
+        <div class="d-none d-lg-flex align-items-center gap-4 nav-group-left">
+          <a class="nav-link-varnika active" href="#hero">Home</a>
+          <a class="nav-link-varnika" href="#collections">Women</a>
+          <a class="nav-link-varnika" href="#collections">Collections</a>
+        </div>
+
+        <!-- Centered Brand Crest & Wordmark -->
+        <a class="navbar-brand varnika-brand mx-auto" href="#hero" aria-label="VARNIKA Home">
+          <span class="crest-emblem crest-emblem-sm">
+            <svg viewBox="0 0 80 80" class="crest-svg" aria-hidden="true">
+              <circle cx="40" cy="40" r="34" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3" />
+              <circle cx="40" cy="40" r="28" fill="none" stroke="currentColor" stroke-width="1.3" />
+            </svg>
+            <span class="crest-letter">V</span>
+          </span>
+          <span class="brand-text-stack">
+            <span class="brand-name">VARNIKA</span>
+            <span class="brand-tag">SILK ATELIER</span>
+          </span>
+        </a>
+
+        <!-- Desktop Right Links + Utility Icons -->
+        <div class="d-flex align-items-center gap-3 gap-lg-4 nav-group-right">
+          <div class="d-none d-lg-flex align-items-center gap-4 me-2">
+            <a class="nav-link-varnika" href="#new-arrivals">New Arrivals</a>
+            <a class="nav-link-varnika" href="#best-sellers">Best Sellers</a>
+            <a class="nav-link-varnika" href="#heritage">Our Story</a>
+          </div>
+
+          <div class="nav-utility-icons d-flex align-items-center gap-3">
+            <button type="button" class="icon-btn" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search sarees">
+              <i class="bi bi-search"></i>
+            </button>
+            <button type="button" class="icon-btn d-none d-sm-inline-flex" data-bs-toggle="modal" data-bs-target="#accountModal" aria-label="Client account">
+              <i class="bi bi-person"></i>
+            </button>
+            <button type="button" class="icon-btn position-relative" data-bs-toggle="offcanvas" data-bs-target="#wishlistDrawer" aria-controls="wishlistDrawer" aria-label="Open wishlist">
+              <i class="bi bi-heart"></i>
+              <span id="wishlistCountBadge" class="utility-badge d-none">0</span>
+            </button>
+            <button type="button" class="icon-btn position-relative" data-bs-toggle="offcanvas" data-bs-target="#bagDrawer" aria-controls="bagDrawer" aria-label="Open shopping bag">
+              <i class="bi bi-bag"></i>
+              <span id="bagCountBadge" class="utility-badge d-none">0</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-start varnika-offcanvas" tabindex="-1" id="mobileNavDrawer" aria-labelledby="mobileNavLabel">
+    <div class="offcanvas-header border-bottom border-gold-subtle px-4 py-3">
+      <div id="mobileNavLabel" class="d-flex align-items-center gap-2">
+        <span class="brand-name fs-5">VARNIKA</span>
+        <span class="brand-tag">ATELIER</span>
+      </div>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+    </div>
+    <div class="offcanvas-body px-4 py-4 d-flex flex-column justify-content-between">
+      <ul class="list-unstyled mobile-nav-list mb-4">
+        <li><a href="#hero" class="mobile-nav-link" data-bs-dismiss="offcanvas">Home</a></li>
+        <li><a href="#collections" class="mobile-nav-link" data-bs-dismiss="offcanvas">Women</a></li>
+        <li><a href="#collections" class="mobile-nav-link" data-bs-dismiss="offcanvas">Collections</a></li>
+        <li><a href="#new-arrivals" class="mobile-nav-link" data-bs-dismiss="offcanvas">New Arrivals</a></li>
+        <li><a href="#best-sellers" class="mobile-nav-link" data-bs-dismiss="offcanvas">Best Sellers</a></li>
+        <li><a href="#heritage" class="mobile-nav-link" data-bs-dismiss="offcanvas">Our Story</a></li>
+        <li><a href="#lookbook" class="mobile-nav-link" data-bs-dismiss="offcanvas">Lookbook</a></li>
+      </ul>
+      <div class="border-top border-gold-subtle pt-4">
+        <button type="button" class="btn btn-varnika-outline w-100 mb-2" data-bs-dismiss="offcanvas" data-bs-toggle="modal" data-bs-target="#accountModal">
+          <i class="bi bi-person me-2"></i>Client Atelier
+        </button>
+        <p class="small text-muted-ivory mb-0 mt-3">Handwoven Kanchipuram Mulberry Silk • Craftsmanship Since Generations</p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 3. FULL-SCREEN CINEMATIC HERO SECTION -->
+    <section id="hero" class="hero-section position-relative overflow-hidden">
+      <!-- Flanking Burgundy Velvet Curtains (Signature Visual Reference) -->
+      <div class="hero-curtain hero-curtain-left" aria-hidden="true"></div>
+      <div class="hero-curtain hero-curtain-right" aria-hidden="true"></div>
+
+      <!-- Hero Editorial Photography -->
+      <div class="hero-media">
+        <img src="assets/images/hero-saree.jpg" alt="Indian fashion model seated in a luminous antique golden Kanchipuram silk saree inside a forest-green heritage room framed by burgundy velvet curtains" class="hero-bg-img" />
+        <div class="hero-vignette"></div>
+      </div>
+
+      <!-- Subtle Heritage Gold Frame Hairline -->
+      <div class="hero-frame-border" aria-hidden="true"></div>
+
+      <!-- Left-Aligned Editorial Content -->
+      <div class="container-fluid px-4 px-lg-5 h-100 position-relative z-2">
+        <div class="row h-100 align-items-center">
+          <div class="col-11 col-md-8 col-lg-6 col-xl-5 hero-content-col">
+            <div class="hero-eyebrow reveal-hero">
+              <span class="eyebrow-line"></span>
+              <span>TRADITION MEETS TOMORROW</span>
+            </div>
+            <h1 class="hero-title reveal-hero">
+              More Than<br />
+              <span class="hero-title-italic">Fashion</span>
+            </h1>
+            <p class="hero-subtitle reveal-hero">
+              A story in every drape.
+            </p>
+            <div class="hero-actions d-flex flex-wrap gap-3 reveal-hero">
+              <a href="#collections" class="btn btn-varnika-gold">
+                EXPLORE COLLECTIONS <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+              <a href="#new-arrivals" class="btn btn-varnika-outline">
+                NEW ARRIVALS <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Right-Edge Vertical Micro Label -->
+      <div class="hero-vertical-tag d-none d-xl-flex" aria-hidden="true">
+        <span>HERITAGE</span>
+        <span class="v-dot"></span>
+        <span>WOVEN FOR</span>
+        <span class="v-dot"></span>
+        <span>TOMORROW</span>
+      </div>
+
+      <!-- Bottom Scroll Indicator -->
+      <a href="#collections" class="hero-scroll-cue" aria-label="Scroll to Collections">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- 4. COLLECTIONS SECTION — CINEMATIC EDITORIAL COMPOSITION -->
+    <section id="collections" class="section-editorial-collections section-forest-deep position-relative overflow-hidden">
+      <div class="container-fluid px-4 px-lg-5">
+
+        <!-- Centered Editorial Heading -->
+        <div class="section-header text-center mx-auto reveal-on-scroll">
+          <span class="section-eyebrow">CURATED ARCHIVES</span>
+          <h2 class="section-title">The Collections</h2>
+          <div class="gold-divider mx-auto">
+            <span></span><i class="bi bi-diamond-fill"></i><span></span>
+          </div>
+          <p class="section-lead">
+            Heirloom silhouettes. Pure mulberry silk. Handwoven by master artisans in Kanchipuram.
+          </p>
+        </div>
+
+        <!-- Composition I: Three Staggered Architectural Arches -->
+        <div class="editorial-arch-stage mx-auto">
+          <div class="row g-4 g-lg-5 align-items-end justify-content-center">
+
+            <!-- Left Arch: Bridal Collection -->
+            <div class="col-12 col-md-6 col-lg-4 reveal-on-scroll reveal-left" style="--reveal-delay: 0ms;">
+              <article class="arch-editorial-item arch-side js-collection-filter" data-category="Bridal Collection">
+                <div class="arch-frame img-reveal-mask">
+                  <img src="assets/images/col-bridal.jpg" alt="Bridal Collection — Crimson and antique gold Kanchipuram bridal silk saree" data-parallax="0.04" loading="lazy" />
+                  <div class="arch-scrim"></div>
+                  <div class="arch-caption">
+                    <span class="collection-kicker">01 • MUHURTHAM</span>
+                    <h3 class="arch-title">Bridal Collection</h3>
+                    <p class="arch-desc">Opulent crimson &amp; pure gold korvai drapes crafted for sacred vows.</p>
+                    <span class="btn-link-gold">EXPLORE <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Center Tall Arch: Kanchipuram Classics -->
+            <div class="col-12 col-md-6 col-lg-4 reveal-on-scroll reveal-scale" style="--reveal-delay: 140ms;">
+              <article class="arch-editorial-item arch-center js-collection-filter" data-category="Kanchipuram Classics">
+                <div class="arch-frame arch-frame-tall img-reveal-mask">
+                  <img src="assets/images/col-kanchipuram.jpg" alt="Kanchipuram Classics — Royal emerald and temple gold zari silk saree" data-parallax="0.06" loading="lazy" />
+                  <div class="arch-scrim"></div>
+                  <div class="arch-caption">
+                    <span class="collection-kicker">02 • HERITAGE</span>
+                    <h3 class="arch-title">Kanchipuram Classics</h3>
+                    <p class="arch-desc">Timeless temple borders, rudraksha motifs, and three-shuttle silk.</p>
+                    <span class="btn-link-gold">EXPLORE <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Right Arch: Festive Elegance -->
+            <div class="col-12 col-md-6 col-lg-4 reveal-on-scroll reveal-right" style="--reveal-delay: 260ms;">
+              <article class="arch-editorial-item arch-side js-collection-filter" data-category="Festive Elegance">
+                <div class="arch-frame img-reveal-mask">
+                  <img src="assets/images/col-festive.jpg" alt="Festive Elegance — Champagne gold Kanchipuram tissue silk saree" data-parallax="0.04" loading="lazy" />
+                  <div class="arch-scrim"></div>
+                  <div class="arch-caption">
+                    <span class="collection-kicker">03 • CELEBRATION</span>
+                    <h3 class="arch-title">Festive Elegance</h3>
+                    <p class="arch-desc">Luminous tissue weaves and burnished zari for candlelit evenings.</p>
+                    <span class="btn-link-gold">EXPLORE <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Centered Editorial Interlude Heading Between Compositions -->
+        <div class="editorial-interlude text-center mx-auto reveal-on-scroll reveal-scale">
+          <span class="section-eyebrow">THE QUIET MUSE</span>
+          <h3 class="interlude-heading">
+            Woven in Silence,<br />
+            <span class="fst-italic text-gold">Draped in Majesty</span>
+          </h3>
+        </div>
+
+        <!-- Composition II: Asymmetrical Oval + Overlapping Circular Medallion (Everyday Heritage) -->
+        <div class="editorial-layered-stage mx-auto">
+          <div class="row align-items-center g-5">
+
+            <!-- Left/Center: Overlapping Oval & Circular Portraits -->
+            <div class="col-lg-7">
+              <div class="layered-portraits-wrap">
+                <!-- Large Tall Oval Portrait -->
+                <div class="oval-portrait-box reveal-on-scroll reveal-left" style="--reveal-delay: 60ms;">
+                  <div class="oval-frame img-reveal-mask">
+                    <img src="assets/images/col-everyday.jpg" alt="Everyday Heritage — Ivory soft Kanchipuram silk saree with delicate gold border" data-parallax="0.05" loading="lazy" />
+                  </div>
+                </div>
+
+                <!-- Overlapping Circular Portrait Medallion -->
+                <div class="circle-portrait-box reveal-on-scroll reveal-right" style="--reveal-delay: 220ms;">
+                  <div class="circle-frame img-reveal-mask">
+                    <img src="assets/images/prod-ivory-temple.jpg" alt="Warm ivory Kanchipuram silk saree with antique gold temple border" data-parallax="-0.04" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Editorial Narrative & CTA -->
+            <div class="col-lg-5 reveal-on-scroll reveal-right" style="--reveal-delay: 160ms;">
+              <div class="layered-editorial-copy">
+                <span class="collection-kicker">04 • QUIET LUXURY</span>
+                <h3 class="editorial-feature-title">Everyday Heritage</h3>
+                <p class="heritage-text">
+                  Feather-light soft mulberry silks woven with restrained antique gold buttis and fine kattam checks—crafted for sunlit mornings, intimate gatherings, and effortless grace.
+                </p>
+                <button type="button" class="btn btn-varnika-outline js-collection-filter" data-category="Everyday Heritage">
+                  EXPLORE EVERYDAY HERITAGE <i class="bi bi-arrow-right ms-2"></i>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. NEW ARRIVALS SECTION (With Category Filtering, Wishlist, Quick View, Add to Bag) -->
+    <section id="new-arrivals" class="section-padding section-forest-mid border-top border-gold-subtle">
+      <div class="container-xl">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-4 mb-5 reveal-on-scroll">
+          <div>
+            <span class="section-eyebrow">FRESH FROM THE LOOM</span>
+            <h2 class="section-title mb-1">New Arrivals</h2>
+            <p class="section-lead mb-0 text-start">Limited-edition weaves released directly from our Kanchipuram looms.</p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="filter-bar d-flex flex-wrap gap-2" role="tablist" aria-label="Filter sarees by collection">
+            <button type="button" class="filter-tab active" data-category="All" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-category="Bridal Collection" role="tab" aria-selected="false">Bridal Collection</button>
+            <button type="button" class="filter-tab" data-category="Kanchipuram Classics" role="tab" aria-selected="false">Kanchipuram Classics</button>
+            <button type="button" class="filter-tab" data-category="Festive Elegance" role="tab" aria-selected="false">Festive Elegance</button>
+            <button type="button" class="filter-tab" data-category="Everyday Heritage" role="tab" aria-selected="false">Everyday Heritage</button>
+          </div>
+        </div>
+
+        <!-- Product Grid (Rendered dynamically via JS) -->
+        <div id="newArrivalsGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- 6. BRAND HERITAGE SECTION -->
+    <section id="heritage" class="section-padding section-forest-deep border-top border-gold-subtle position-relative overflow-hidden">
+      <div class="container-xl">
+        <div class="row align-items-center g-5">
+          <!-- Left Editorial Image with Offset Gold Frame -->
+          <div class="col-lg-6 reveal-on-scroll reveal-left">
+            <div class="heritage-frame-wrap img-reveal-mask">
+              <div class="heritage-gold-offset" aria-hidden="true"></div>
+              <img src="assets/images/heritage-loom.jpg" alt="Master weaver's hands guiding golden zari threads across a deep forest-green Kanchipuram silk loom" class="heritage-img" data-parallax="0.06" loading="lazy" />
+              <div class="heritage-caption-badge">
+                <span class="d-block small-caps">KANCHIPURAM, TAMIL NADU</span>
+                <span class="font-serif fst-italic">Est. Three-Shuttle Korvai Craft</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Story Content -->
+          <div class="col-lg-6 reveal-on-scroll reveal-right">
+            <span class="section-eyebrow">OUR STORY</span>
+            <h2 class="section-title mb-4">
+              Woven Through <span class="fst-italic text-gold">Generations.</span>
+            </h2>
+            <p class="heritage-text">
+              In the temple town of Kanchipuram, every VARNIKA saree begins as raw, three-ply mulberry silk twisted for heirloom strength and dipped in pure silver-gold zari. Over eighteen days on a traditional teakwood pit loom, two weavers work in silent rhythm—interlocking body and border through the revered <em>Korvai</em> technique.
+            </p>
+            <p class="heritage-text">
+              From sacred temple spires and mayil-chakram peacocks to whisper-soft tissue drapes, we preserve centuries-old South Indian handloom mastery for the modern connoisseur—creating not mere garments, but living family heirlooms.
+            </p>
+
+            <!-- 3 Craft Pillars (Matching video's 3-column heritage badges) -->
+            <div class="row g-3 mt-4 pt-3 border-top border-gold-subtle">
+              <div class="col-4">
+                <div class="pillar-item">
+                  <i class="bi bi-award text-gold fs-4 mb-2 d-block"></i>
+                  <span class="pillar-title">Silk Mark Certified</span>
+                  <span class="pillar-sub">100% Pure Mulberry</span>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="pillar-item">
+                  <i class="bi bi-gem text-gold fs-4 mb-2 d-block"></i>
+                  <span class="pillar-title">Tested Pure Zari</span>
+                  <span class="pillar-sub">Silver &amp; 24K Gold Coat</span>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="pillar-item">
+                  <i class="bi bi-stars text-gold fs-4 mb-2 d-block"></i>
+                  <span class="pillar-title">18-Day Loom</span>
+                  <span class="pillar-sub">Handwoven Korvai</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-2">
+              <a href="#lookbook" class="btn btn-varnika-outline">
+                VIEW THE EDITORIAL LOOKBOOK <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BEST SELLERS SECTION (Asymmetric 4-Piece Editorial Bento matching video 00:16–00:17) -->
+    <section id="best-sellers" class="section-padding section-forest-mid border-top border-gold-subtle">
+      <div class="container-xl">
+        <div class="section-header text-center mx-auto reveal-on-scroll">
+          <span class="section-eyebrow">MOST COVETED</span>
+          <h2 class="section-title">Best Sellers</h2>
+          <p class="section-lead">The signature Kanchipuram drapes our patrons reach for most.</p>
+        </div>
+
+        <!-- Asymmetric Mosaic Grid populated by JS -->
+        <div id="bestSellersMosaic" class="row g-4 mt-2 align-items-stretch"></div>
+
+        <div class="text-center mt-5 reveal-on-scroll">
+          <a href="#new-arrivals" class="btn btn-varnika-outline">
+            EXPLORE ALL WEAVES <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. EDITORIAL LOOKBOOK SECTION -->
+    <section id="lookbook" class="section-padding section-forest-deep border-top border-gold-subtle">
+      <div class="container-xl">
+        <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 mb-5 reveal-on-scroll">
+          <div>
+            <span class="section-eyebrow">AUTUMN / WINTER ARCHIVE</span>
+            <h2 class="section-title mb-0">Editorial Lookbook</h2>
+          </div>
+          <p class="section-lead mb-0 text-md-end">
+            Cinematic portraits of pure silk in architectural stillness.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Large Cinematic Wide Frame -->
+          <div class="col-lg-8 reveal-on-scroll reveal-scale">
+            <article class="lookbook-frame lookbook-frame-wide img-reveal-mask">
+              <img src="assets/images/lookbook-wide.jpg" alt="Two Indian models in crimson and antique gold Kanchipuram silk sarees inside a dark forest-green heritage pavilion with burgundy velvet drapes" data-parallax="0.05" loading="lazy" />
+              <div class="lookbook-scrim"></div>
+              <div class="lookbook-caption">
+                <span class="collection-kicker">LOOK 01 • THE ROYAL PAVILION</span>
+                <h3 class="lookbook-title">Crimson &amp; Burnished Gold</h3>
+                <p class="lookbook-desc mb-3">Paired temple-border Kanchipuram weaves photographed under warm oil-lamp chiaroscuro.</p>
+                <button type="button" class="btn btn-varnika-gold btn-sm js-quick-view" data-product-id="var-01">
+                  SHOP THE LOOK <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tall Portrait Frame -->
+          <div class="col-lg-4 reveal-on-scroll reveal-right" style="--reveal-delay: 140ms;">
+            <article class="lookbook-frame lookbook-frame-tall img-reveal-mask">
+              <img src="assets/images/lookbook-portrait.jpg" alt="Indian model wearing a midnight-green and pure gold zari Kanchipuram silk saree near a sunlit carved wooden doorway" data-parallax="0.07" loading="lazy" />
+              <div class="lookbook-scrim"></div>
+              <div class="lookbook-caption">
+                <span class="collection-kicker">LOOK 02 • SANCTUM</span>
+                <h3 class="lookbook-title">Midnight Emerald Zari</h3>
+                <p class="lookbook-desc mb-3">Architectural pleats in pure mulberry silk and antique gold checks.</p>
+                <button type="button" class="btn btn-varnika-outline btn-sm js-quick-view" data-product-id="var-02">
+                  SHOP THE LOOK <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pre-Footer Brand Manifesto (Matching video 00:20–00:21) -->
+    <section class="manifesto-strip border-top border-gold-subtle text-center reveal-on-scroll reveal-scale">
+      <div class="container">
+        <div class="gold-divider mx-auto mb-3">
+          <span></span><i class="bi bi-diamond-fill"></i><span></span>
+        </div>
+        <h3 class="manifesto-title">MORE THAN FASHION</h3>
+        <p class="manifesto-sub">A STORY IN EVERY DRAPE</p>
+        <p class="manifesto-note mx-auto">
+          Rooted in tradition. Woven for tomorrow. Thank you for being a part of our story.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. NEWSLETTER & FOOTER -->
+  <footer id="footer" class="varnika-footer border-top border-gold-subtle">
+    <div class="container-xl py-5">
+      <div class="row g-5">
+
+        <!-- Brand Column -->
+        <div class="col-lg-3 col-md-6">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="crest-emblem crest-emblem-sm">
+              <svg viewBox="0 0 80 80" class="crest-svg" aria-hidden="true">
+                <circle cx="40" cy="40" r="34" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3" />
+                <circle cx="40" cy="40" r="28" fill="none" stroke="currentColor" stroke-width="1.3" />
+              </svg>
+              <span class="crest-letter">V</span>
+            </span>
+            <div>
+              <div class="brand-name">VARNIKA</div>
+              <div class="brand-tag">SILK ATELIER</div>
+            </div>
+          </div>
+          <p class="footer-blurb">
+            Thoughtfully curated Kanchipuram pure mulberry silk sarees, bridging centuries of South Indian loom heritage with contemporary luxury.
+          </p>
+          <p class="footer-signature font-serif fst-italic">Tradition lives beautifully.</p>
+        </div>
+
+        <!-- Shop Links -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h4 class="footer-heading">SHOP</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#new-arrivals" class="js-collection-filter" data-category="All">New Arrivals</a></li>
+            <li><a href="#new-arrivals" class="js-collection-filter" data-category="Bridal Collection">Bridal Collection</a></li>
+            <li><a href="#new-arrivals" class="js-collection-filter" data-category="Kanchipuram Classics">Kanchipuram Classics</a></li>
+            <li><a href="#new-arrivals" class="js-collection-filter" data-category="Festive Elegance">Festive Elegance</a></li>
+            <li><a href="#best-sellers">Best Sellers</a></li>
+          </ul>
+        </div>
+
+        <!-- Atelier Links -->
+        <div class="col-lg-3 col-md-6 col-6">
+          <h4 class="footer-heading">ATELIER</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#heritage">Our Story</a></li>
+            <li><a href="#heritage">Korvai Craftsmanship</a></li>
+            <li><a href="#lookbook">Editorial Lookbook</a></li>
+            <li><a href="#footer" data-bs-toggle="modal" data-bs-target="#accountModal">Private Styling</a></li>
+            <li><a href="#footer" data-bs-toggle="modal" data-bs-target="#accountModal">Silk Care Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Stay In Touch / Newsletter Form -->
+        <div class="col-lg-4 col-md-6">
+          <h4 class="footer-heading">STAY IN TOUCH</h4>
+          <p class="footer-blurb mb-3">
+            Be the first to know about private loom releases, bridal trunk shows, and stories from our weavers.
+          </p>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <div class="input-group newsletter-input-group">
+              <label for="newsletterEmail" class="visually-hidden">Email address</label>
+              <input type="email" id="newsletterEmail" class="form-control newsletter-input" placeholder="YOUR EMAIL ADDRESS" required />
+              <button type="submit" class="btn btn-varnika-gold newsletter-submit" aria-label="Subscribe to newsletter">
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+            <div class="form-check mt-2">
+              <input class="form-check-input varnika-checkbox" type="checkbox" id="newsletterConsent" checked />
+              <label class="form-check-label small text-muted-ivory" for="newsletterConsent">
+                I agree to receive atelier updates from VARNIKA.
+              </label>
+            </div>
+            <div id="newsletterFeedback" class="newsletter-feedback mt-2" aria-live="polite"></div>
+          </form>
+
+          <!-- Social Media Icons -->
+          <div class="social-links d-flex gap-3 mt-4">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="VARNIKA on Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="VARNIKA on Pinterest"><i class="bi bi-pinterest"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="VARNIKA on Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="VARNIKA on YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom border-top border-gold-subtle py-3">
+      <div class="container-xl d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="mb-0 small text-muted-ivory">&copy; 2026 VARNIKA SILK ATELIER. ALL RIGHTS RESERVED.</p>
+        <p class="mb-0 small text-muted-ivory">Pure Kanchipuram Mulberry Silk • Handcrafted in India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE MODALS & DRAWERS ================= -->
+
+  <!-- Quick View Modal -->
+  <div class="modal fade" id="quickViewModal" tabindex="-1" aria-labelledby="quickViewTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content varnika-modal">
+        <button type="button" class="btn-close btn-close-white modal-close-abs" data-bs-dismiss="modal" aria-label="Close Quick View"></button>
+        <div class="row g-0">
+          <div class="col-md-6">
+            <div class="qv-img-wrap">
+              <img id="qvImage" src="assets/images/col-kanchipuram.jpg" alt="" />
+            </div>
+          </div>
+          <div class="col-md-6 p-4 p-lg-5 d-flex flex-column justify-content-between">
+            <div>
+              <span id="qvCategory" class="section-eyebrow mb-2 d-block">KANCHIPURAM CLASSICS</span>
+              <h3 id="qvTitle" class="font-serif fs-2 text-ivory mb-2">Saree Title</h3>
+              <p id="qvPrice" class="qv-price mb-3">₹48,500</p>
+              <p id="qvDesc" class="small text-muted-ivory mb-4"></p>
+
+              <div class="qv-specs border-top border-bottom border-gold-subtle py-3 mb-4">
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="text-muted-ivory">Fabric</span>
+                  <span id="qvFabric" class="text-ivory">Pure Mulberry Silk</span>
+                </div>
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="text-muted-ivory">Weave</span>
+                  <span id="qvWeave" class="text-ivory">Handwoven Korvai</span>
+                </div>
+                <div class="d-flex justify-content-between small">
+                  <span class="text-muted-ivory">Blouse Piece</span>
+                  <span class="text-ivory">Included (0.90m Unstitched)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex gap-2">
+              <button type="button" id="qvAddToBagBtn" class="btn btn-varnika-gold flex-grow-1">
+                ADD TO BAG <i class="bi bi-bag ms-2"></i>
+              </button>
+              <button type="button" id="qvWishlistBtn" class="btn btn-varnika-outline px-3" aria-label="Toggle wishlist">
+                <i class="bi bi-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content varnika-modal p-4 p-lg-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h3 id="searchModalLabel" class="font-serif fs-3 mb-0 text-ivory">Search the Atelier</h3>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close search"></button>
+        </div>
+        <div class="mb-4">
+          <input type="search" id="searchInput" class="form-control newsletter-input py-3" placeholder="Search by saree name, colour, bridal, zari, tissue..." autocomplete="off" />
+        </div>
+        <div id="searchResults" class="row g-3 search-results-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Client Account / Silk Care Modal -->
+  <div class="modal fade" id="accountModal" tabindex="-1" aria-labelledby="accountModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content varnika-modal p-4 p-lg-5">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <div>
+            <span class="section-eyebrow">PRIVATE CLIENTELE</span>
+            <h3 id="accountModalLabel" class="font-serif fs-3 mb-0 text-ivory">VARNIKA Atelier</h3>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close account modal"></button>
+        </div>
+        <p class="small text-muted-ivory mb-4">
+          Sign in to access your saved heirloom weaves, private bridal consultations, and insured dispatch tracking.
+        </p>
+        <form id="accountDemoForm" novalidate>
+          <div class="mb-3">
+            <label for="accountEmail" class="form-label small text-muted-ivory">EMAIL ADDRESS</label>
+            <input type="email" id="accountEmail" class="form-control newsletter-input" placeholder="patron@varnika.in" required />
+          </div>
+          <div class="mb-4">
+            <label for="accountPass" class="form-label small text-muted-ivory">PASSCODE</label>
+            <input type="password" id="accountPass" class="form-control newsletter-input" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn btn-varnika-gold w-100">ENTER ATELIER</button>
+          <div id="accountFeedback" class="newsletter-feedback mt-3" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Offcanvas -->
+  <div class="offcanvas offcanvas-end varnika-offcanvas" tabindex="-1" id="bagDrawer" aria-labelledby="bagDrawerLabel">
+    <div class="offcanvas-header border-bottom border-gold-subtle px-4 py-3">
+      <div>
+        <span class="section-eyebrow d-block mb-0">YOUR SELECTION</span>
+        <h3 id="bagDrawerLabel" class="font-serif fs-4 mb-0 text-ivory">Shopping Bag</h3>
+      </div>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close shopping bag"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between p-4">
+      <div id="bagItemsContainer" class="drawer-items-scroll"></div>
+
+      <div id="bagSummaryFooter" class="border-top border-gold-subtle pt-4 mt-3">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <span class="small text-muted-ivory">Complimentary Insured Delivery</span>
+          <span class="small text-gold">INCLUDED</span>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <span class="font-serif fs-5 text-ivory">Estimated Subtotal</span>
+          <span id="bagSubtotal" class="font-serif fs-4 text-gold">₹0</span>
+        </div>
+        <button type="button" id="checkoutDemoBtn" class="btn btn-varnika-gold w-100">
+          PROCEED TO CHECKOUT <i class="bi bi-arrow-right ms-2"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Offcanvas -->
+  <div class="offcanvas offcanvas-end varnika-offcanvas" tabindex="-1" id="wishlistDrawer" aria-labelledby="wishlistDrawerLabel">
+    <div class="offcanvas-header border-bottom border-gold-subtle px-4 py-3">
+      <div>
+        <span class="section-eyebrow d-block mb-0">CURATED SAVES</span>
+        <h3 id="wishlistDrawerLabel" class="font-serif fs-4 mb-0 text-ivory">Your Wishlist</h3>
+      </div>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close wishlist"></button>
+    </div>
+    <div class="offcanvas-body p-4">
+      <div id="wishlistItemsContainer" class="drawer-items-scroll"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3 z-3">
+    <div id="varnikaToast" class="toast varnika-toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-body d-flex align-items-center justify-content-between gap-3">
+        <span id="varnikaToastMsg">Added to your Shopping Bag.</span>
+        <button type="button" class="btn-close btn-close-white btn-sm" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
